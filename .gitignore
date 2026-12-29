@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+1-airbnb-prices/data/
+2-michelin-images/data/
+3-steam-reviews/model/
+4-twitch-graph/twitch.graphml
